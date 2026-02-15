@@ -1,0 +1,253 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="24506" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="BYZ-38-t0r">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="24504"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <scenes>
+        <!--View Controller-->
+        <scene sceneID="tne-QT-ifu">
+            <objects>
+                <viewController id="BYZ-38-t0r" customClass="ViewController" customModule="CurrencyConverter" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="8bC-Xf-vdC">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" spacing="25" translatesAutoresizingMaskIntoConstraints="NO" id="rzk-Ma-nAn">
+                                <rect key="frame" x="58.333333333333371" y="243.66666666666663" width="276.33333333333326" height="364.66666666666674"/>
+                                <subviews>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="CurrencyConverter" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="bzj-sR-CcQ">
+                                        <rect key="frame" x="0.0" y="0.0" width="276.33333333333331" height="34.666666666666664"/>
+                                        <fontDescription key="fontDescription" name="Baskerville-Bold" family="Baskerville" pointSize="30"/>
+                                        <nil key="textColor"/>
+                                        <nil key="highlightedColor"/>
+                                    </label>
+                                    <stackView opaque="NO" contentMode="scaleToFill" spacing="63" translatesAutoresizingMaskIntoConstraints="NO" id="A4n-Dc-OJj">
+                                        <rect key="frame" x="0.0" y="59.666666666666657" width="276.33333333333331" height="34"/>
+                                        <subviews>
+                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Enter USD:" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="ABU-Qx-ERY">
+                                                <rect key="frame" x="0.0" y="0.0" width="82" height="34"/>
+                                                <fontDescription key="fontDescription" name="Baskerville" family="Baskerville" pointSize="17"/>
+                                                <nil key="textColor"/>
+                                                <nil key="highlightedColor"/>
+                                            </label>
+                                            <textField opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="248" contentHorizontalAlignment="left" contentVerticalAlignment="center" borderStyle="roundedRect" textAlignment="natural" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="nRN-9k-Eb8">
+                                                <rect key="frame" x="145" y="0.0" width="131.33333333333337" height="34"/>
+                                                <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                                                <textInputTraits key="textInputTraits"/>
+                                                <connections>
+                                                    <action selector="usd:" destination="BYZ-38-t0r" eventType="editingDidEnd" id="b5T-CJ-7JF"/>
+                                                    <action selector="usdAmt:" destination="BYZ-38-t0r" eventType="editingDidEnd" id="EHn-55-r0d"/>
+                                                </connections>
+                                            </textField>
+                                        </subviews>
+                                    </stackView>
+                                    <stackView opaque="NO" contentMode="scaleToFill" spacing="87" translatesAutoresizingMaskIntoConstraints="NO" id="c5k-Fy-Gb2">
+                                        <rect key="frame" x="0.0" y="118.66666666666666" width="276.33333333333331" height="28"/>
+                                        <subviews>
+                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Euro" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="NjP-QO-8yf">
+                                                <rect key="frame" x="0.0" y="0.0" width="128.33333333333334" height="28"/>
+                                                <fontDescription key="fontDescription" name="Baskerville" family="Baskerville" pointSize="17"/>
+                                                <nil key="textColor"/>
+                                                <nil key="highlightedColor"/>
+                                            </label>
+                                            <switch opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="750" verticalHuggingPriority="750" contentHorizontalAlignment="center" contentVerticalAlignment="center" on="YES" translatesAutoresizingMaskIntoConstraints="NO" id="8D3-qh-qel">
+                                                <rect key="frame" x="215.33333333333334" y="0.0" width="63.000000000000028" height="28"/>
+                                                <connections>
+                                                    <action selector="euro:" destination="BYZ-38-t0r" eventType="valueChanged" id="mah-Gs-46H"/>
+                                                </connections>
+                                            </switch>
+                                        </subviews>
+                                    </stackView>
+                                    <stackView opaque="NO" contentMode="scaleToFill" alignment="bottom" spacing="72" translatesAutoresizingMaskIntoConstraints="NO" id="P8L-Wk-16B">
+                                        <rect key="frame" x="0.0" y="171.66666666666666" width="276.33333333333331" height="28"/>
+                                        <subviews>
+                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Icelandic Króna" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="5ih-10-LqM">
+                                                <rect key="frame" x="0.0" y="8.333333333333373" width="143.33333333333334" height="19.666666666666671"/>
+                                                <fontDescription key="fontDescription" name="Baskerville" family="Baskerville" pointSize="17"/>
+                                                <nil key="textColor"/>
+                                                <nil key="highlightedColor"/>
+                                            </label>
+                                            <switch opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="750" verticalHuggingPriority="750" contentHorizontalAlignment="center" contentVerticalAlignment="center" on="YES" translatesAutoresizingMaskIntoConstraints="NO" id="Odl-dI-kKT">
+                                                <rect key="frame" x="215.33333333333334" y="0.0" width="63.000000000000028" height="28"/>
+                                                <connections>
+                                                    <action selector="krona:" destination="BYZ-38-t0r" eventType="valueChanged" id="our-pB-cxa"/>
+                                                </connections>
+                                            </switch>
+                                        </subviews>
+                                    </stackView>
+                                    <stackView opaque="NO" contentMode="scaleToFill" alignment="bottom" spacing="65" translatesAutoresizingMaskIntoConstraints="NO" id="ff7-4j-7Xf">
+                                        <rect key="frame" x="0.0" y="224.66666666666666" width="276.33333333333331" height="28"/>
+                                        <subviews>
+                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Indian Rupee" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="lFy-k0-exk">
+                                                <rect key="frame" x="0.0" y="8.333333333333373" width="150.33333333333334" height="19.666666666666671"/>
+                                                <fontDescription key="fontDescription" name="Baskerville" family="Baskerville" pointSize="17"/>
+                                                <nil key="textColor"/>
+                                                <nil key="highlightedColor"/>
+                                            </label>
+                                            <switch opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="750" verticalHuggingPriority="750" contentHorizontalAlignment="center" contentVerticalAlignment="center" on="YES" translatesAutoresizingMaskIntoConstraints="NO" id="PQd-kp-dOO">
+                                                <rect key="frame" x="215.33333333333334" y="0.0" width="63.000000000000028" height="28"/>
+                                                <connections>
+                                                    <action selector="rupee:" destination="BYZ-38-t0r" eventType="valueChanged" id="qg1-vK-Ogn"/>
+                                                </connections>
+                                            </switch>
+                                        </subviews>
+                                    </stackView>
+                                    <stackView opaque="NO" contentMode="scaleToFill" spacing="75" translatesAutoresizingMaskIntoConstraints="NO" id="WA3-iY-VZE">
+                                        <rect key="frame" x="0.0" y="277.66666666666674" width="276.33333333333331" height="28"/>
+                                        <subviews>
+                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Belize Dollar" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="d6C-Cq-xbT">
+                                                <rect key="frame" x="0.0" y="0.0" width="140.33333333333334" height="28"/>
+                                                <fontDescription key="fontDescription" name="Baskerville" family="Baskerville" pointSize="17"/>
+                                                <nil key="textColor"/>
+                                                <nil key="highlightedColor"/>
+                                            </label>
+                                            <switch opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="750" verticalHuggingPriority="750" contentHorizontalAlignment="center" contentVerticalAlignment="center" on="YES" translatesAutoresizingMaskIntoConstraints="NO" id="gVh-rl-0Kj">
+                                                <rect key="frame" x="215.33333333333334" y="0.0" width="63.000000000000028" height="28"/>
+                                                <connections>
+                                                    <action selector="belize:" destination="BYZ-38-t0r" eventType="valueChanged" id="0jj-65-OFo"/>
+                                                </connections>
+                                            </switch>
+                                        </subviews>
+                                    </stackView>
+                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="6rT-WN-8PT">
+                                        <rect key="frame" x="0.0" y="330.66666666666674" width="276.33333333333331" height="34"/>
+                                        <color key="tintColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                        <state key="normal" title="Button"/>
+                                        <buttonConfiguration key="configuration" style="filled" title="Convert">
+                                            <fontDescription key="titleFontDescription" name="Rockwell-Regular" family="Rockwell" pointSize="20"/>
+                                        </buttonConfiguration>
+                                        <connections>
+                                            <action selector="calculate:" destination="BYZ-38-t0r" eventType="touchUpInside" id="Wsn-cI-CHL"/>
+                                        </connections>
+                                    </button>
+                                </subviews>
+                            </stackView>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="6Tk-OE-BBY"/>
+                        <color key="backgroundColor" red="0.6481677294" green="0.90332460400000003" blue="0.72925549749999996" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                        <constraints>
+                            <constraint firstItem="rzk-Ma-nAn" firstAttribute="centerY" secondItem="8bC-Xf-vdC" secondAttribute="centerY" id="k9h-TU-rK1"/>
+                            <constraint firstItem="rzk-Ma-nAn" firstAttribute="centerX" secondItem="8bC-Xf-vdC" secondAttribute="centerX" id="kOx-LW-lsK"/>
+                        </constraints>
+                    </view>
+                    <connections>
+                        <outlet property="usdText" destination="nRN-9k-Eb8" id="wuZ-hG-5Nr"/>
+                        <segue destination="xyL-j5-EbJ" kind="presentation" identifier="toConversions" id="8C1-CJ-vac"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="dkx-z0-nzr" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="-71" y="127"/>
+        </scene>
+        <!--Conv View View-->
+        <scene sceneID="Yng-0Z-ZJe">
+            <objects>
+                <viewController id="xyL-j5-EbJ" customClass="ConvViewView" customModule="CurrencyConverter" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="v1g-bA-hJs">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="793"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" alignment="center" spacing="50" translatesAutoresizingMaskIntoConstraints="NO" id="nE3-mO-ept">
+                                <rect key="frame" x="30" y="445" width="333" height="248"/>
+                                <subviews>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Amount in USD" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="O0o-R4-8eT">
+                                        <rect key="frame" x="86.333333333333329" y="0.0" width="160.66666666666669" height="25.333333333333332"/>
+                                        <fontDescription key="fontDescription" name="Baskerville-Bold" family="Baskerville" pointSize="22"/>
+                                        <nil key="textColor"/>
+                                        <nil key="highlightedColor"/>
+                                    </label>
+                                    <stackView opaque="NO" contentMode="scaleToFill" spacing="50" translatesAutoresizingMaskIntoConstraints="NO" id="8ra-vS-9Ui">
+                                        <rect key="frame" x="24.333333333333343" y="75.333333333333357" width="284.33333333333326" height="172.66666666666663"/>
+                                        <subviews>
+                                            <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" alignment="top" spacing="30" translatesAutoresizingMaskIntoConstraints="NO" id="saT-C2-YOQ">
+                                                <rect key="frame" x="0.0" y="0.0" width="122.66666666666667" height="172.66666666666666"/>
+                                                <subviews>
+                                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Euro: " textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="uUU-SV-VAt">
+                                                        <rect key="frame" x="0.0" y="0.0" width="45" height="20.666666666666668"/>
+                                                        <fontDescription key="fontDescription" name="Baskerville" family="Baskerville" pointSize="18"/>
+                                                        <nil key="textColor"/>
+                                                        <nil key="highlightedColor"/>
+                                                    </label>
+                                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" verticalHuggingPriority="251" text="Icelandic Króna:" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="w1U-er-Mia">
+                                                        <rect key="frame" x="0.0" y="50.666666666666629" width="122.66666666666667" height="20.666666666666671"/>
+                                                        <fontDescription key="fontDescription" name="Baskerville" family="Baskerville" pointSize="18"/>
+                                                        <nil key="textColor"/>
+                                                        <nil key="highlightedColor"/>
+                                                    </label>
+                                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" verticalHuggingPriority="252" text="Indian Rupee:" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="HUs-9F-DPh">
+                                                        <rect key="frame" x="0.0" y="101.33333333333326" width="103.33333333333333" height="20.666666666666671"/>
+                                                        <fontDescription key="fontDescription" name="Baskerville" family="Baskerville" pointSize="18"/>
+                                                        <nil key="textColor"/>
+                                                        <nil key="highlightedColor"/>
+                                                    </label>
+                                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" verticalHuggingPriority="251" text="Belize Dollar:" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="nbT-jU-bKx">
+                                                        <rect key="frame" x="0.0" y="152" width="98.666666666666671" height="20.666666666666657"/>
+                                                        <fontDescription key="fontDescription" name="Baskerville" family="Baskerville" pointSize="18"/>
+                                                        <nil key="textColor"/>
+                                                        <nil key="highlightedColor"/>
+                                                    </label>
+                                                </subviews>
+                                            </stackView>
+                                            <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" alignment="bottom" spacing="30" translatesAutoresizingMaskIntoConstraints="NO" id="vfz-gO-DQN">
+                                                <rect key="frame" x="172.66666666666666" y="0.0" width="111.66666666666666" height="172.66666666666666"/>
+                                                <subviews>
+                                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" verticalHuggingPriority="251" text="Euro Amount" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="gZo-Fk-dFb">
+                                                        <rect key="frame" x="11.333333333333343" y="0.0" width="100.33333333333333" height="20.666666666666668"/>
+                                                        <fontDescription key="fontDescription" name="Baskerville" family="Baskerville" pointSize="18"/>
+                                                        <nil key="textColor"/>
+                                                        <nil key="highlightedColor"/>
+                                                    </label>
+                                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Krona Amount" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="tVb-d6-uiO">
+                                                        <rect key="frame" x="0.0" y="50.666666666666629" width="111.66666666666667" height="20.666666666666671"/>
+                                                        <fontDescription key="fontDescription" name="Baskerville" family="Baskerville" pointSize="18"/>
+                                                        <nil key="textColor"/>
+                                                        <nil key="highlightedColor"/>
+                                                    </label>
+                                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Rupee Amount" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Kxd-Yg-AWg">
+                                                        <rect key="frame" x="0.66666666666665719" y="101.33333333333326" width="111" height="20.666666666666671"/>
+                                                        <fontDescription key="fontDescription" name="Baskerville" family="Baskerville" pointSize="18"/>
+                                                        <nil key="textColor"/>
+                                                        <nil key="highlightedColor"/>
+                                                    </label>
+                                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Belize Amount" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="ciB-gi-TQQ">
+                                                        <rect key="frame" x="4" y="152" width="107.66666666666667" height="20.666666666666657"/>
+                                                        <fontDescription key="fontDescription" name="Baskerville" family="Baskerville" pointSize="18"/>
+                                                        <nil key="textColor"/>
+                                                        <nil key="highlightedColor"/>
+                                                    </label>
+                                                </subviews>
+                                            </stackView>
+                                        </subviews>
+                                    </stackView>
+                                </subviews>
+                            </stackView>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="AMg-Uv-Hg7"/>
+                        <color key="backgroundColor" red="0.6481677294" green="0.90332460400000003" blue="0.72925549749999996" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                        <constraints>
+                            <constraint firstItem="AMg-Uv-Hg7" firstAttribute="bottom" secondItem="nE3-mO-ept" secondAttribute="bottom" constant="100" id="Bdw-S0-2hH"/>
+                            <constraint firstItem="AMg-Uv-Hg7" firstAttribute="trailing" secondItem="nE3-mO-ept" secondAttribute="trailing" constant="30" id="Tud-cy-JgO"/>
+                            <constraint firstItem="nE3-mO-ept" firstAttribute="leading" secondItem="AMg-Uv-Hg7" secondAttribute="leading" constant="30" id="dQX-vJ-xtO"/>
+                        </constraints>
+                    </view>
+                    <connections>
+                        <outlet property="AmtInUSD" destination="O0o-R4-8eT" id="dnM-ee-LHa"/>
+                        <outlet property="belizeLabel" destination="nbT-jU-bKx" id="BD3-Wk-7QM"/>
+                        <outlet property="belizeOutput" destination="ciB-gi-TQQ" id="bRc-jO-5cg"/>
+                        <outlet property="euroLabel" destination="uUU-SV-VAt" id="UTZ-hN-2Bn"/>
+                        <outlet property="euroOutput" destination="gZo-Fk-dFb" id="To7-jw-mC0"/>
+                        <outlet property="kronaLabel" destination="w1U-er-Mia" id="Cqp-me-uvd"/>
+                        <outlet property="kronaOutput" destination="tVb-d6-uiO" id="ZYQ-zU-XeK"/>
+                        <outlet property="rupeeLabel" destination="HUs-9F-DPh" id="eeE-Jj-vRp"/>
+                        <outlet property="rupeeOutput" destination="Kxd-Yg-AWg" id="f76-Nx-T1q"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="we8-aa-aj3" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="754.96183206106866" y="126.7605633802817"/>
+        </scene>
+    </scenes>
+</document>
